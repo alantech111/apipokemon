@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéBuscador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>PokéBuscador</h1>
+            <p>Encuentra información de cualquier Pokémon</p>
+        </header>
+        
+        <div class="search-container">
+            <input type="text" id="pokemon-input" placeholder="Ingresa nombre o número de Pokémon">
+            <button id="search-btn">Buscar</button>
+        </div>
+        
+        <div id="error-message" class="hidden">
+            <p>¡Pokémon no encontrado! Intenta con otro nombre o número.</p>
+        </div>
+        
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Buscando Pokémon...</p>
+        </div>
+        
+        <div id="pokemon-data" class="hidden">
+            <div class="pokemon-card">
+                <div class="pokemon-header">
+                    <h2 id="pokemon-name"></h2>
+                    <span id="pokemon-id"></span>
+                </div>
+                
+                <div class="pokemon-image">
+                    <img id="pokemon-img" src="" alt="Imagen del Pokémon">
+                </div>
+                
+                <div class="pokemon-details">
+                    <div class="detail-row">
+                        <span class="label">Tipo(s):</span>
+                        <span id="pokemon-types"></span>
+                    </div>
+                    
+                    <div class="detail-row">
+                        <span class="label">Altura:</span>
+                        <span id="pokemon-height"></span>
+                    </div>
+                    
+                    <div class="detail-row">
+                        <span class="label">Peso:</span>
+                        <span id="pokemon-weight"></span>
+                    </div>
+                    
+                    <div class="detail-row">
+                        <span class="label">Habilidades:</span>
+                        <span id="pokemon-abilities"></span>
+                    </div>
+                    
+                    <div class="stats-container">
+                        <h3>Estadísticas</h3>
+                        <div id="pokemon-stats"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
